@@ -1,1 +1,1 @@
-Welcome to the Unofficial XLingPap wiki!
+Welcome to the Unofficial XLingPaper wiki!
