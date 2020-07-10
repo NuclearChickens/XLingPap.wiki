@@ -13,3 +13,15 @@ In XLingPaper, text fields will be highlighted in a crosshatch pattern. In the s
 
 <a href="https://imgur.com/iLPsxJS"><img src="https://i.imgur.com/iLPsxJS.png" title="source: imgur.com" /></a>
 
+To add text click on these fields and type or paste your text. The next photo shows what the different fields are.
+
+<a href="https://imgur.com/2AkDq1G"><img src="https://i.imgur.com/2AkDq1G.png" title="source: imgur.com" /></a>
+
+To add text to the chapters click on the plus sign to the left of the chapter title.
+
+<a href="https://imgur.com/uxuReNs"><img src="https://i.imgur.com/uxuReNs.png" title="source: imgur.com" /></a>
+
+********
+
+<a href="https://imgur.com/XMwvbIv"><img src="https://i.imgur.com/XMwvbIv.png" title="source: imgur.com" /></a>
+
